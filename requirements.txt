@@ -1,0 +1,1 @@
+# No external pip dependencies; uses Python standard library and tk.
